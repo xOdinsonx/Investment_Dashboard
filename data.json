@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-06T21:03:47.607Z",
+  "generatedAt": "2026-12-08T02:45:46.384Z",
   "quotes": {
     "NVDA": {
-      "price": 138.81,
-      "changePercent": -7.8103,
-      "prevClose": 150.57,
-      "marketCap": 3345321.1627276903,
+      "price": 130.87,
+      "changePercent": -5.72,
+      "prevClose": 138.81,
+      "marketCap": 3153966.9445275627,
       "name": "NVIDIA Corporation",
       "week52High": 243.37,
       "week52Low": 124.5,
@@ -23,41 +23,41 @@
       "priceTarget": null,
       "news": [
         {
-          "headline": "2 Healthcare Stocks That Keep Raising Guidance — and Why Many Investors Keep Ignoring Them",
-          "url": "https://finnhub.io/api/news?id=a53fb6bfa31c0ad97fa48679f3096b6dfdeb16d3830cb202f4ca9cc8eaf0d686",
+          "headline": "Warren Buffett Sold All of Berkshire's Airline Stocks in 2020. Berkshire Now Owns About $5.4 Billion of Delta Air Lines.",
+          "url": "https://finnhub.io/api/news?id=fe06fb7e33eaaa6e3989629296963f3e94533c39a5ff5771a56c104cd50b6a7a",
           "source": "Yahoo",
-          "datetime": 1796585702
+          "datetime": 1796692802
         },
         {
-          "headline": "1 Reason Quantum Computing Inc. (QUBT) Could Be the Best Quantum Computing Stock to Buy Before 2027",
-          "url": "https://finnhub.io/api/news?id=ba00a1155fcbf42d45de965017bc64d5b9e88e737b85adc07230f36629600d02",
+          "headline": "Prediction: A $5,000 Investment in Nvidia Stock Today Will Be Worth This Much by 2030, According to a Wall Street Analyst",
+          "url": "https://finnhub.io/api/news?id=7dcfdf690bcc5d3d01c944c1685083a6cb101252c096101ee9b7a0c13ab3cfe7",
           "source": "Yahoo",
-          "datetime": 1796585496
+          "datetime": 1796692802
         },
         {
-          "headline": "Investors expect the Fed to pencil in about 2 hikes for 2027 — more would be ‘a hawkish signal,’ a top economist says",
-          "url": "https://finnhub.io/api/news?id=cde29ae30124b4d2287f9f7b1bfc27ab0c20d0c1326c9f34a269fdde53266fac",
+          "headline": "Jensen Huang’s Nvidia Stake Has Lost $81 Billion Since October. He Hasn’t Sold a Share on the Market Since March",
+          "url": "https://finnhub.io/api/news?id=42516dd6b2d112364c147b6b95d593676195b4710e54d5cb6f929859d32596ba",
           "source": "Yahoo",
-          "datetime": 1796585400
+          "datetime": 1796691016
         }
       ],
       "insiderSentiment": {
         "year": 2026,
-        "month": 11,
+        "month": 12,
         "mspr": -100,
-        "change": -530000
+        "change": -500000
       }
     },
     "GOOGL": {
-      "price": 285.39,
-      "changePercent": -2.1665,
-      "prevClose": 291.71,
-      "marketCap": 3508584.6599999997,
+      "price": 287.75,
+      "changePercent": 0.8269,
+      "prevClose": 285.39,
+      "marketCap": 3537598.5,
       "name": "Alphabet Inc.",
       "week52High": 408.61,
       "week52Low": 262.73,
-      "peTTM": 14.8862,
-      "dividendYield": 0.3051,
+      "peTTM": 15.0907,
+      "dividendYield": 0.3009,
       "avgVolume10D": 40.52554,
       "recommendation": {
         "period": "2026-12-01",
@@ -70,22 +70,22 @@
       "priceTarget": null,
       "news": [
         {
-          "headline": "Elon Musk Says Google Wants More SpaceX Compute. Here's What He Didn't Say.",
-          "url": "https://finnhub.io/api/news?id=fec12359e2c7de7a0a2df0ddcbbdc52dee41564c70069d26f385856fe555bf24",
+          "headline": "The Most Powerful AI Models Are Now Free for Gen Z Jobseekers on dearCC",
+          "url": "https://finnhub.io/api/news?id=a34e1beae670417a43d8ac40c4a29e537f916a974b7177159ce498088bc71e12",
           "source": "Yahoo",
-          "datetime": 1796583994
+          "datetime": 1796694060
         },
         {
-          "headline": "2 Top Cloud Stocks to Buy for 2027 and Beyond",
-          "url": "https://finnhub.io/api/news?id=71b2da0c6074bc69479ae40a89700f72b62e143322612cfa8b264608d20901b0",
+          "headline": "Amazon favored to build UK’s biggest data center in Teesside- ITV",
+          "url": "https://finnhub.io/api/news?id=dfeed7dbd411d69ea0807dd9823e88c90c6f164118e3cc043140b34e660ac951",
           "source": "Yahoo",
-          "datetime": 1796583002
+          "datetime": 1796688129
         },
         {
-          "headline": "What SpaceX’s Plans to Rent AI Computing Capacity Means for Anthropic",
-          "url": "https://finnhub.io/api/news?id=bdcc4943ce5372716def09253b2e1cfa00b9a1edba7d412e46caefaa3fb62464",
+          "headline": "Tesla’s $29,990 Cybercab “Only Moves With a $299-a-Month Subscription,” per Electrek. Problem for Consumers, Recurring Revenue for Tesla",
+          "url": "https://finnhub.io/api/news?id=b4cadb3c3b3836f762348af08d784c7af13441c88f2ac800d9774db31ed1e3d4",
           "source": "Yahoo",
-          "datetime": 1796577480
+          "datetime": 1796686791
         }
       ],
       "insiderSentiment": {
@@ -96,10 +96,10 @@
       }
     },
     "MSFT": {
-      "price": 450,
-      "changePercent": -3.6629,
-      "prevClose": 467.11,
-      "marketCap": 3341787.34637473,
+      "price": 458.57,
+      "changePercent": 1.9044,
+      "prevClose": 450,
+      "marketCap": 3405429.9366309866,
       "name": "Microsoft Corporation",
       "week52High": 559.15,
       "week52Low": 349.2,
@@ -117,22 +117,22 @@
       "priceTarget": null,
       "news": [
         {
-          "headline": "Haleon And 2 British AI Healthcare Stocks To Watch",
-          "url": "https://finnhub.io/api/news?id=22f7b06a942c157222ce475cea3225fcd06d07ecb56b92fb79592641ec4cada9",
+          "headline": "How OpenAI Growth Concerns Will Impact Microsoft (MSFT) Investors",
+          "url": "https://finnhub.io/api/news?id=bcf3f3798439a12affbd1cdd1d218bda050ab9c4694946dc33605e96fcadb07f",
           "source": "Yahoo",
-          "datetime": 1796580430
+          "datetime": 1796692307
         },
         {
-          "headline": "Billionaire Louis Bacon’s Moore Capital Opened a $206 Million Meta Stake and Raised Its Microsoft Shares 710.9%",
-          "url": "https://finnhub.io/api/news?id=32fc236654bbd696906a928695ebff7869154360ecb378df830f7595d9e07b96",
+          "headline": "S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla —  NVDA, TSLA, SPCX, MSFT In Focus",
+          "url": "https://finnhub.io/api/news?id=9cb7233fa143ed34432cbbe60d8e6d90678aed288042d9d264fcf80ba982fa0a",
           "source": "Yahoo",
-          "datetime": 1796578439
+          "datetime": 1796689034
         },
         {
-          "headline": "Satya Nadella Says Copilot Fusion Leads Coding Agents at “Up to 67% Lower Cost per Task.” A Warning for Anthropic’s Claude Code",
-          "url": "https://finnhub.io/api/news?id=6ba3a82f6d50252dce75b109a8d6f1fd3635847c2d96f21b7c50623cdf49b77a",
+          "headline": "Bad News for Nvidia: Neoclouds Are Now Expected to Spend $515 Billion Less Through 2030",
+          "url": "https://finnhub.io/api/news?id=2780fa41f0e18d708247ee29a6a735d5cb3697f1d2eaf702652bc93e144838a5",
           "source": "Yahoo",
-          "datetime": 1796575909
+          "datetime": 1796686525
         }
       ],
       "insiderSentiment": {
@@ -143,10 +143,10 @@
       }
     },
     "AMZN": {
-      "price": 254.52,
-      "changePercent": -1.6462,
-      "prevClose": 258.78,
-      "marketCap": 2752159.793228266,
+      "price": 255.26,
+      "changePercent": 0.2907,
+      "prevClose": 254.52,
+      "marketCap": 2760161.574438852,
       "name": "Amazon.com Inc",
       "week52High": 287.2,
       "week52Low": 196,
@@ -164,22 +164,22 @@
       "priceTarget": null,
       "news": [
         {
-          "headline": "2 Top Cloud Stocks to Buy for 2027 and Beyond",
-          "url": "https://finnhub.io/api/news?id=71b2da0c6074bc69479ae40a89700f72b62e143322612cfa8b264608d20901b0",
+          "headline": "Amazon favored to build UK’s biggest data center in Teesside- ITV",
+          "url": "https://finnhub.io/api/news?id=dfeed7dbd411d69ea0807dd9823e88c90c6f164118e3cc043140b34e660ac951",
           "source": "Yahoo",
-          "datetime": 1796583002
+          "datetime": 1796688129
         },
         {
-          "headline": "Harvard finds just 2.9% of Americans pay for AI, and the biggest providers keep fewer than half their subscribers a year",
-          "url": "https://finnhub.io/api/news?id=e1ec36522c58573327a68163033c618fa94874f817b66cd58553e154b77a6ce4",
+          "headline": "Marubeni Acquires Majority Interest in Kitsch as Founders Continue to Lead One of the Fastest-Growing Brands in Haircare",
+          "url": "https://finnhub.io/api/news?id=a3e62a14f1b0abdd70ae6174ec68dfe0214e6cbd88f57cac6adee97a8bff42ae",
           "source": "Yahoo",
-          "datetime": 1796573547
+          "datetime": 1796685120
         },
         {
-          "headline": "AWS CEO Sees “50 to 90%” of Workloads on Open-Weights Models. That’s Good News for Amazon and Alphabet",
-          "url": "https://finnhub.io/api/news?id=dd08237f17abb27399974d657da3fedcc754dbca39d269d249fc60deea887a17",
+          "headline": "Wall Street is sorting the AI trade by who can pay for it",
+          "url": "https://finnhub.io/api/news?id=dc972c25a0afcb8b2b022e73f5f9838a37dca66eb2214c8ec9e37aadcc68c022",
           "source": "Yahoo",
-          "datetime": 1796570481
+          "datetime": 1796682130
         }
       ],
       "insiderSentiment": {
@@ -190,14 +190,14 @@
       }
     },
     "AVGO": {
-      "price": 317.18,
-      "changePercent": -7.8179,
-      "prevClose": 344.08,
-      "marketCap": 1514099.867142581,
+      "price": 310.22,
+      "changePercent": -2.1943,
+      "prevClose": 317.18,
+      "marketCap": 1480875.4280498412,
       "name": "Broadcom Inc",
       "week52High": 495,
       "week52Low": 278,
-      "peTTM": 39.5688,
+      "peTTM": 38.5309,
       "dividendYield": 1.87972,
       "avgVolume10D": 30.85396,
       "recommendation": {
@@ -211,22 +211,22 @@
       "priceTarget": null,
       "news": [
         {
-          "headline": "Broadcom Inc. (AVGO): Custom AI Chips Are Booming, but the Stock Isn’t",
-          "url": "https://finnhub.io/api/news?id=b23936251122560522ce39806b7d0112fcf2ad4fa006e21cd889a58369fd398a",
+          "headline": "Stock Market Today, Dec. 7: Nvidia Falls After Delayed 10-Q Filing Discloses Material Internal-Control Weaknesses",
+          "url": "https://finnhub.io/api/news?id=1a92951964e34c42fc8d2aa660a27042ed6b899eec18e82fe6bde5e7e62d78a6",
           "source": "Yahoo",
-          "datetime": 1796572333
+          "datetime": 1796684008
         },
         {
-          "headline": "What To Expect In Markets This Week: AVGO, GME, ADBE, LULU, COST Earnings, Fed Meeting, CPI And More",
-          "url": "https://finnhub.io/api/news?id=85bf0015f30c10c613ba02082af095accb8d65f454193d43ff0dbc84bb32484d",
+          "headline": "Not Nvidia. Not Broadcom. This Is the Artificial Intelligence (AI) Chip Stock Wall Street Is Underestimating for 2027.",
+          "url": "https://finnhub.io/api/news?id=ecd7c5fb8b4ae0218041cd0c0f64ccf6e9eed991df82f83cf1653d8fbd671fa8",
           "source": "Yahoo",
-          "datetime": 1796566878
+          "datetime": 1796682002
         },
         {
-          "headline": "Not Good: TSMC’s C.C. Wei Told Broadcom’s Hock Tan He Has “Other Good Friends.” Broadcom Needs More Wafers",
-          "url": "https://finnhub.io/api/news?id=642b003ede8c11b7989ff8bba947dac9da6c8566c96fd8f5ee44a9f03d9acf0c",
+          "headline": "Claude Stock Portfolio: Top 5 Stock Picks and Performance Six Months Later",
+          "url": "https://finnhub.io/api/news?id=0c5e7e57296bcd2e306cfd1f486b9564e901dac2f313e121b5c05b14434a2ca6",
           "source": "Yahoo",
-          "datetime": 1796566629
+          "datetime": 1796681920
         }
       ],
       "insiderSentiment": {
@@ -237,10 +237,10 @@
       }
     },
     "META": {
-      "price": 625.7,
-      "changePercent": -0.2884,
-      "prevClose": 627.51,
-      "marketCap": 1599440.0523593128,
+      "price": 650.6,
+      "changePercent": 3.9795,
+      "prevClose": 625.7,
+      "marketCap": 1663090.4621575885,
       "name": "Meta Platforms, Inc.",
       "week52High": 779.8192,
       "week52Low": 520.26,
@@ -258,22 +258,22 @@
       "priceTarget": null,
       "news": [
         {
-          "headline": "Billionaire Louis Bacon’s Moore Capital Opened a $206 Million Meta Stake and Raised Its Microsoft Shares 710.9%",
-          "url": "https://finnhub.io/api/news?id=32fc236654bbd696906a928695ebff7869154360ecb378df830f7595d9e07b96",
+          "headline": "The Most Powerful AI Models Are Now Free for Gen Z Jobseekers on dearCC",
+          "url": "https://finnhub.io/api/news?id=a34e1beae670417a43d8ac40c4a29e537f916a974b7177159ce498088bc71e12",
           "source": "Yahoo",
-          "datetime": 1796578439
+          "datetime": 1796694060
         },
         {
-          "headline": "Applied Digital Is “Existentially Tied” to CoreWeave, Warns Ed Zitron. It Needs $10 Billion for the Meta Build",
-          "url": "https://finnhub.io/api/news?id=ed092a369d99c4717d9ff5d7859e81aefb3d84ddccf447a981b7a0780f0b3682",
+          "headline": "Bad News for Nvidia: Neoclouds Are Now Expected to Spend $515 Billion Less Through 2030",
+          "url": "https://finnhub.io/api/news?id=2780fa41f0e18d708247ee29a6a735d5cb3697f1d2eaf702652bc93e144838a5",
           "source": "Yahoo",
-          "datetime": 1796577646
+          "datetime": 1796686525
         },
         {
-          "headline": "Meta, Reddit, or AppLovin? Why Investors May Want to Pounce on 2 of These Ad Stocks Right Now but Wait on the Third.",
-          "url": "https://finnhub.io/api/news?id=6dcdc53692a21e2d98f80db50a02ec0c3cbd31d6614430c2b2e80621f62113cc",
+          "headline": "Stock Market Today, Dec. 7: Nasdaq Tumbles as Nvidia's CEO Controversy and Anthropic's AI Slowdown Warning Rattle Wall Street",
+          "url": "https://finnhub.io/api/news?id=1c26e39574312a6a6652dae794942cc689155a242733dfe18e0e865b4247c095",
           "source": "Yahoo",
-          "datetime": 1796577602
+          "datetime": 1796682733
         }
       ],
       "insiderSentiment": {
@@ -284,14 +284,14 @@
       }
     },
     "MU": {
-      "price": 727.08,
-      "changePercent": -4.4698,
-      "prevClose": 761.1,
-      "marketCap": 931341.6999984618,
+      "price": 678.12,
+      "changePercent": -6.7338,
+      "prevClose": 727.08,
+      "marketCap": 868627.2056805354,
       "name": "Micron Technology, Inc.",
       "week52High": 1255,
       "week52Low": 221.69,
-      "peTTM": 10.961,
+      "peTTM": 10.1688,
       "dividendYield": 0.59841,
       "avgVolume10D": 41.15286,
       "recommendation": {
@@ -305,22 +305,22 @@
       "priceTarget": null,
       "news": [
         {
-          "headline": "Intel and Micron Stock Have Each Lost at Least 40% Since June. Only 1 Looks Better Set Up for 2027 to Me.",
-          "url": "https://finnhub.io/api/news?id=636f69bc41db2f33959bb898f27067b9fecba3db7cc33fa588829f9f71768fa0",
+          "headline": "Micron Stock And Korean AI Chip Leaders Linked To Premium Memory Demand",
+          "url": "https://finnhub.io/api/news?id=c66589162c8e3bb625f6af4473c81962ad649d885a939122210625cef1ade46f",
           "source": "Yahoo",
-          "datetime": 1796584382
+          "datetime": 1796692217
         },
         {
-          "headline": "Micron Technology (MU) Leaves Mobile NAND To Focus On AI Data Center SSDs",
-          "url": "https://finnhub.io/api/news?id=b223a2f06e2a57421bde800022cbbee5086f7d5d515b7f04d0d23144e008709f",
+          "headline": "Micron Is Up 138% in 2026 but 46% Off Its June High: Take Profits, or Buy More?",
+          "url": "https://finnhub.io/api/news?id=8d7a630c5cd9019795ff8c57ee477926c09bcc7f81988b9653c5fa79a0e2ba06",
           "source": "Yahoo",
-          "datetime": 1796577084
+          "datetime": 1796686952
         },
         {
-          "headline": "Anthropic Just Overtook Meta in Market Value. One Posted an Operating Loss. Time to Buy Meta?",
-          "url": "https://finnhub.io/api/news?id=a4b4936c029d7452969d780ebc01e43f5c681e794fdefa145153b3178ed4064a",
+          "headline": "Bernstein Says Micron’s DRAM Is Trending Less Favorably. Lam Research Got 16% of Its Fiscal 2026 Revenue From Micron",
+          "url": "https://finnhub.io/api/news?id=711c5c3fd6e46cb1399a7b38129658e1723cd730dda26ceddf8e36800e2d3581",
           "source": "Yahoo",
-          "datetime": 1796573132
+          "datetime": 1796686693
         }
       ],
       "insiderSentiment": {
@@ -331,14 +331,14 @@
       }
     },
     "AMD": {
-      "price": 451.14,
-      "changePercent": -8.0113,
-      "prevClose": 490.43,
-      "marketCap": 739908.9645724186,
+      "price": 428.69,
+      "changePercent": -4.9763,
+      "prevClose": 451.14,
+      "marketCap": 703089.0390093373,
       "name": "Advanced Micro Devices, Inc.",
       "week52High": 658.52,
       "week52Low": 188.22,
-      "peTTM": 97.1137,
+      "peTTM": 91.9775,
       "dividendYield": null,
       "avgVolume10D": 38.90269,
       "recommendation": {
@@ -352,22 +352,22 @@
       "priceTarget": null,
       "news": [
         {
-          "headline": "Gavin Baker Warns Huawei “May Catch Nvidia” in AI Hardware. That’s a Bigger Threat Than Lost China Sales",
-          "url": "https://finnhub.io/api/news?id=058f692d0dff0b4899492eaab64da91d63391d9ff66e5def1cd39109824ecdd6",
+          "headline": "Jensen Huang’s Nvidia Stake Has Lost $81 Billion Since October. He Hasn’t Sold a Share on the Market Since March",
+          "url": "https://finnhub.io/api/news?id=42516dd6b2d112364c147b6b95d593676195b4710e54d5cb6f929859d32596ba",
           "source": "Yahoo",
-          "datetime": 1796575922
+          "datetime": 1796691016
         },
         {
-          "headline": "Not Good: TSMC’s C.C. Wei Told Broadcom’s Hock Tan He Has “Other Good Friends.” Broadcom Needs More Wafers",
-          "url": "https://finnhub.io/api/news?id=642b003ede8c11b7989ff8bba947dac9da6c8566c96fd8f5ee44a9f03d9acf0c",
+          "headline": "Hewlett Packard Enterprise (HPE) Unveils Sovereign Cloud Push And New AI Infrastructure Tie Up",
+          "url": "https://finnhub.io/api/news?id=7629c617cbeabad2f9cc793a77a12323c2aafa64e463b1f0ed50cb89010e6348",
           "source": "Yahoo",
-          "datetime": 1796566629
+          "datetime": 1796689068
         },
         {
-          "headline": "AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here’s the One I’d Invest in Today",
-          "url": "https://finnhub.io/api/news?id=39e906cd6e337bfe8a0835d26f57ff562da93a701fe0efb3921320591970e02d",
+          "headline": "Warning for Nvidia: “If We Believe” A800 Is a National Security Risk, So Are Its RTX 5090 Gaming Cards",
+          "url": "https://finnhub.io/api/news?id=ed4679292d5925c108d72ce26fed63ce0cc72c1055c472a7ebf2ab14a573be4f",
           "source": "Yahoo",
-          "datetime": 1796512502
+          "datetime": 1796686855
         }
       ],
       "insiderSentiment": {
@@ -378,16 +378,16 @@
       }
     },
     "ORCL": {
-      "price": 97.52,
-      "changePercent": -9.4438,
-      "prevClose": 107.69,
-      "marketCap": 303280.73093849083,
+      "price": 94.8,
+      "changePercent": -2.7892,
+      "prevClose": 97.52,
+      "marketCap": 294821.6945391756,
       "name": "Oracle Corporation",
       "week52High": 250.25,
       "week52Low": 96.66,
       "peTTM": 16.0296,
       "dividendYield": 1.37634,
-      "avgVolume10D": 33.2934,
+      "avgVolume10D": 33.3933,
       "recommendation": {
         "period": "2026-12-01",
         "strongBuy": 15,
@@ -399,22 +399,22 @@
       "priceTarget": null,
       "news": [
         {
-          "headline": "Jeff Bezos Sold Amazon Stock on the Day of Its 2026 High. His Stake Has Lost $26 Billion Since",
-          "url": "https://finnhub.io/api/news?id=b5f36ba7416650c305f607f0b7d2b7fe6281a7aff8ee6f2ab5a436bc129fdd2c",
+          "headline": "Jensen Huang’s Nvidia Stake Has Lost $81 Billion Since October. He Hasn’t Sold a Share on the Market Since March",
+          "url": "https://finnhub.io/api/news?id=42516dd6b2d112364c147b6b95d593676195b4710e54d5cb6f929859d32596ba",
           "source": "Yahoo",
-          "datetime": 1796565060
+          "datetime": 1796691016
         },
         {
-          "headline": "Bloom Energy vs. Constellation Energy: Which Energy Stock Is a Better Buy?",
-          "url": "https://finnhub.io/api/news?id=550d66ebab443883adc20c4778fc3efc835986d01a4947a42204565bcfc0db35",
+          "headline": "Oracle Stock Is Down 55% in a Year, Pushing Its Dividend Yield to 2%",
+          "url": "https://finnhub.io/api/news?id=15120eaf011af9778187d56a85acae96f19a2ae32ac608697474bbc70430cf4d",
           "source": "Yahoo",
-          "datetime": 1796562836
+          "datetime": 1796684239
         },
         {
-          "headline": "Blue Owl Is the Real Loser in OpenAI’s Revenue Stall. Here’s the Number That Matters",
-          "url": "https://finnhub.io/api/news?id=515fe5b9fcd3c6c3ed559092fedf535e97524167ea10f730dbcb049e0c3cf55f",
+          "headline": "Larry Ellison lost about $10B as Oracle stock plunged 9.4% — the same day a $2B investor suit against him went public",
+          "url": "https://finnhub.io/api/news?id=54fc13de0e30152fb9ac2945fb49c4e3af154a704110dcec69957aa595928511",
           "source": "Yahoo",
-          "datetime": 1796544057
+          "datetime": 1796682600
         }
       ],
       "insiderSentiment": {
@@ -425,16 +425,16 @@
       }
     },
     "CSCO": {
-      "price": 109.46,
-      "changePercent": 0.3668,
-      "prevClose": 109.06,
-      "marketCap": 431540.3749295734,
+      "price": 110.64,
+      "changePercent": 1.078,
+      "prevClose": 109.46,
+      "marketCap": 436192.4698668665,
       "name": "Cisco Systems Inc",
       "week52High": 130.3656,
       "week52Low": 72.8,
-      "peTTM": 28.8482,
+      "peTTM": 29.1592,
       "dividendYield": 3.22581,
-      "avgVolume10D": 24.43975,
+      "avgVolume10D": 24.81677,
       "recommendation": {
         "period": "2026-12-01",
         "strongBuy": 8,
@@ -446,22 +446,22 @@
       "priceTarget": null,
       "news": [
         {
-          "headline": "When will AI break today’s encryption? Analyst shares his forecast",
-          "url": "https://finnhub.io/api/news?id=f90ed5f55df8c64c27a4ec33e0dada89be65b8d117409592d7ee00b7400532a1",
+          "headline": "Wall Street is sorting the AI trade by who can pay for it",
+          "url": "https://finnhub.io/api/news?id=dc972c25a0afcb8b2b022e73f5f9838a37dca66eb2214c8ec9e37aadcc68c022",
           "source": "Yahoo",
-          "datetime": 1796474686
+          "datetime": 1796682130
         },
         {
-          "headline": "Cisco Stock And AI Infrastructure Names Worth Watching Before the Fed Decision",
-          "url": "https://finnhub.io/api/news?id=a11e6e5f633eaa51a5ef07d030279f11a36a69eae447f154f87b184dfaa164f4",
+          "headline": "Why Cisco isn't worried about AI infrastructure spending: CEO explains",
+          "url": "https://finnhub.io/api/news?id=ab769bf3cf5a761e533123fbd5c4050a15b75c974b925fef9af8c97581671b6a",
           "source": "Yahoo",
-          "datetime": 1796461977
+          "datetime": 1796681922
         },
         {
-          "headline": "Cisco Soars 13% in a Week on NSA’s Post-Quantum Warning: Jeetu Patel Calls Security “The Issue of Our Time”",
-          "url": "https://finnhub.io/api/news?id=223c76bfda6a0785685863dfd4cd0a5e6541f61e8aaafe4e1bf949fc7f29cc45",
+          "headline": "Cybersecurity vs quantum computing: which sector offers better value",
+          "url": "https://finnhub.io/api/news?id=f9429991a8df8cae23e00046162ad4f16c46700d8c940139340ab2b0e2821fd5",
           "source": "Yahoo",
-          "datetime": 1796460138
+          "datetime": 1796678696
         }
       ],
       "insiderSentiment": {
@@ -472,16 +472,16 @@
       }
     },
     "ETN": {
-      "price": 342.78,
-      "changePercent": -3.7162,
-      "prevClose": 356.01,
-      "marketCap": 133170.03365300782,
+      "price": 328.21,
+      "changePercent": -4.2505,
+      "prevClose": 342.78,
+      "marketCap": 127509.58454614757,
       "name": "Eaton Corporation PLC",
       "week52High": 478,
       "week52Low": 301.4271,
-      "peTTM": 34.1549,
+      "peTTM": 33.0599,
       "dividendYield": 1.50402,
-      "avgVolume10D": 3.02846,
+      "avgVolume10D": 2.93012,
       "recommendation": {
         "period": "2026-12-01",
         "strongBuy": 9,
@@ -493,22 +493,22 @@
       "priceTarget": null,
       "news": [
         {
-          "headline": "Vertiv Is Down 50% From Its May High. BMO Still Sees $279",
-          "url": "https://finnhub.io/api/news?id=97c16879830dc67a94872967455682577dd02498713b84c054cdbda1fa88505b",
+          "headline": "Dana Prices $1.7 Billion Senior Notes Offering",
+          "url": "https://finnhub.io/api/news?id=94c097ab559874653012840b0be93f5c203946c6e4f24eb27ddbc2089bc6aac4",
           "source": "Yahoo",
-          "datetime": 1796552445
+          "datetime": 1796682000
         },
         {
-          "headline": "Eaton’s Quarterly Sales Grew 4 Times as Fast as Emerson’s, but Dividend Safety Is Another Story",
-          "url": "https://finnhub.io/api/news?id=4226892d3b59c6dd1e37b7455137660ba34143b98137392778541c9701ea3411",
+          "headline": "Allegion Appoints Louis V. Pinkham to Board of Directors",
+          "url": "https://finnhub.io/api/news?id=6e38ccf5a2b0d29a9cf5b70f6af741fe223dfbed6a596e5ac7a78ec7dd7ada5b",
           "source": "Yahoo",
-          "datetime": 1796491055
+          "datetime": 1796680800
         },
         {
-          "headline": "3 Stocks Retail Investors Are Watching As TSMC Expands Its Arizona Chip Buildout",
-          "url": "https://finnhub.io/api/news?id=c26ac3cc1f8fb174b7792382adc51fcd8eb2f6e275fc168ee4ffb82341c994d6",
+          "headline": "Dana Stockholders Approve Combination with Eaton's Mobility Business",
+          "url": "https://finnhub.io/api/news?id=dd3404f95e44901835805e78bdd2c6b336b7a9bb1632e07564e73da2bb959b9b",
           "source": "Yahoo",
-          "datetime": 1796429742
+          "datetime": 1796677500
         }
       ],
       "insiderSentiment": {
@@ -519,14 +519,14 @@
       }
     },
     "MRVL": {
-      "price": 151.91,
-      "changePercent": -5.909,
-      "prevClose": 161.45,
-      "marketCap": 133407.36133289445,
+      "price": 146.71,
+      "changePercent": -3.4231,
+      "prevClose": 151.91,
+      "marketCap": 128840.7268964499,
       "name": "Marvell Technology, Inc.",
       "week52High": 329.88,
       "week52Low": 70.685,
-      "peTTM": 93.1811,
+      "peTTM": 89.9914,
       "dividendYield": 0.42834,
       "avgVolume10D": 35.5002,
       "recommendation": {
@@ -540,22 +540,22 @@
       "priceTarget": null,
       "news": [
         {
-          "headline": "5 Jim Cramer Stock Picks With the Most Upside Heading Into 2027",
-          "url": "https://finnhub.io/api/news?id=f580ee46a4ac3359ff8aeae51d03be3df1c5e9f762cf17ff9e5d641c95d28ce7",
+          "headline": "2 AI Stocks to Buy After Earnings: MRVL, NTAP",
+          "url": "https://finnhub.io/api/news?id=b05d66ee250600ceb9b8e9f4c8b6defb020591c5cc6cee5df8b410da3f92ca5e",
           "source": "Yahoo",
-          "datetime": 1796572629
+          "datetime": 1796683800
         },
         {
-          "headline": "Prediction: This Will Be Marvell's Stock Price by the End of 2027",
-          "url": "https://finnhub.io/api/news?id=ffb6586b2283b84a02e5e345b55b1ae6b7cc6a0a6d56b93fb134c822d07a4893",
+          "headline": "Lumentum (LITE) Reports Rapid Sales Growth as Marvell Agrees to Buy It",
+          "url": "https://finnhub.io/api/news?id=dcf73a08112eb38860eca2f2bdc2893811e8d2ea8a96d0fc42227f07b48a4bcf",
           "source": "Yahoo",
-          "datetime": 1796568482
+          "datetime": 1796675256
         },
         {
-          "headline": "Not Good: TSMC’s C.C. Wei Told Broadcom’s Hock Tan He Has “Other Good Friends.” Broadcom Needs More Wafers",
-          "url": "https://finnhub.io/api/news?id=642b003ede8c11b7989ff8bba947dac9da6c8566c96fd8f5ee44a9f03d9acf0c",
+          "headline": "Can Marvell (MRVL) Turn Custom AI Demand Into Sustained Growth?",
+          "url": "https://finnhub.io/api/news?id=023f36afd59977054cbd5b56dfb161591e6f622bb04a692cca0679f1c0b78ad3",
           "source": "Yahoo",
-          "datetime": 1796566629
+          "datetime": 1796674832
         }
       ],
       "insiderSentiment": {
@@ -566,16 +566,16 @@
       }
     },
     "DELL": {
-      "price": 355.17,
-      "changePercent": -5.5851,
-      "prevClose": 376.18,
-      "marketCap": 225821.61322503973,
+      "price": 334.14,
+      "changePercent": -5.9211,
+      "prevClose": 355.17,
+      "marketCap": 212450.48333127308,
       "name": "Dell Technologies Inc",
       "week52High": 595.51,
       "week52Low": 110.22,
-      "peTTM": 14.5663,
+      "peTTM": 13.5976,
       "dividendYield": 1.98898,
-      "avgVolume10D": 12.89339,
+      "avgVolume10D": 12.8936,
       "recommendation": {
         "period": "2026-12-01",
         "strongBuy": 10,
@@ -587,22 +587,22 @@
       "priceTarget": null,
       "news": [
         {
-          "headline": "Super Micro Just Posted a $19.9 Billion Quarter. Why Is the Stock Down 48% in Six Months?",
-          "url": "https://finnhub.io/api/news?id=915d3fe3ac9e5c866b9f0c1c4f4838dd11878be0950aaf74e2327fef6665cf07",
+          "headline": "Hewlett Packard Enterprise Unveils AI Expansion, Led by $1.2 Billion Vultr Order",
+          "url": "https://finnhub.io/api/news?id=12ea97560ab11cff0048669b36ae6d9abe0f7ba5e2cb412481fd008502d6451e",
           "source": "Yahoo",
-          "datetime": 1796584656
+          "datetime": 1796674337
         },
         {
-          "headline": "Nvidia Says It’s Shipping “Over 1,000 Vera Rubin Racks” a Month. At Bernstein’s Price, That’s $90 Billion a Year",
-          "url": "https://finnhub.io/api/news?id=3ada16c39d4b5257b6867bcf2c73241618325fcb63843f16c3af6a6759a49e67",
+          "headline": "Cerebras Sinks 6%, Nvidia Down 6% as AI Chip Selloff Deepens Ahead of Fed",
+          "url": "https://finnhub.io/api/news?id=e7ac3b3f8af0c10b94b7a8c1efff768c6da9fcdbd7504216ebe21d41e1d6aad6",
           "source": "Yahoo",
-          "datetime": 1796575054
+          "datetime": 1796668764
         },
         {
-          "headline": "Trump’s Top Economist Calls Nvidia’s Feynman “100 Times Faster Than the Blackwells.” That’s a Problem for CoreWeave",
-          "url": "https://finnhub.io/api/news?id=72394e167bcbac390d754ace4d843e5e2b722fab2573e0e80c651d2d42b86c8e",
+          "headline": "Why Morgan Stanley Prefers a Little-Known AI Supplier Over ‘Wildcard’ Apple Stock",
+          "url": "https://finnhub.io/api/news?id=daa7ae7ed636fc393f9a1805e43a8be6777c9cd0a7042e1c6f5b693dba849bed",
           "source": "Yahoo",
-          "datetime": 1796548405
+          "datetime": 1796662980
         }
       ],
       "insiderSentiment": {
@@ -613,16 +613,16 @@
       }
     },
     "ANET": {
-      "price": 196.05,
-      "changePercent": -2.5354,
-      "prevClose": 201.15,
-      "marketCap": 247690.02197638925,
+      "price": 191.2,
+      "changePercent": -2.4739,
+      "prevClose": 196.05,
+      "marketCap": 241562.53188542512,
       "name": "Arista Networks, Inc.",
       "week52High": 217.4099,
       "week52Low": 115.42,
       "peTTM": 52.1233,
       "dividendYield": null,
-      "avgVolume10D": 8.85055,
+      "avgVolume10D": 8.80562,
       "recommendation": {
         "period": "2026-12-01",
         "strongBuy": 10,
@@ -634,40 +634,40 @@
       "priceTarget": null,
       "news": [
         {
-          "headline": "Astera Labs And 2 Other Profitable AI Stocks To Own",
-          "url": "https://finnhub.io/api/news?id=11b0e3b7be93c577a90989391b72eaa44a0765564ddf0853daf573d51ae7ae1c",
+          "headline": "What Will Decide Cisco Stock Over The Coming Six Months?",
+          "url": "https://finnhub.io/api/news?id=6a65347bb4cb3aa9c6964209a5ca1d1d65115e06b2992b8addc3232e7f9f1a24",
           "source": "Yahoo",
-          "datetime": 1796534098
+          "datetime": 1796676414
         },
         {
-          "headline": "Mark Zuckerberg’s Meta Stake Has Lost $52 Billion Since September. 12 Million of His Shares Are Pledged as Collateral",
-          "url": "https://finnhub.io/api/news?id=df8fcfac0f04733e5edba251069cab4602c380914e8026ae097f696db8f026cc",
-          "source": "Yahoo",
-          "datetime": 1796423967
+          "headline": "Arista Networks, Inc. (ANET) Presents at 10th Annual Wells Fargo TMT Summit Transcript",
+          "url": "https://finnhub.io/api/news?id=8a7e6ecbec24d42b58f3ad0787a0e0a832fc670b987aada556a09522a405b8c9",
+          "source": "SeekingAlpha",
+          "datetime": 1796662511
         },
         {
-          "headline": "Coherent Sinks 7%, Astera Labs Down 7% as OpenAI Revenue Shortfall Report Hits AI Optics",
-          "url": "https://finnhub.io/api/news?id=ab4d0a24f5b88f22e05b215fce7199afec3e539ab76e37a3c4162410ae562573",
+          "headline": "Ciena Stock Has Been Cut in Half. Is It a Buy Before Thursday’s Earnings?",
+          "url": "https://finnhub.io/api/news?id=00c9c548e52f73240b454723df2e899c2551c29f64ddba3d10271677656fe68b",
           "source": "Yahoo",
-          "datetime": 1796402333
+          "datetime": 1796656109
         }
       ],
       "insiderSentiment": {
         "year": 2026,
         "month": 12,
         "mspr": -100,
-        "change": -5612
+        "change": -306248
       }
     },
     "EQIX": {
-      "price": 1014.52,
-      "changePercent": -0.2282,
-      "prevClose": 1016.84,
-      "marketCap": 100425.63244693371,
+      "price": 1007.85,
+      "changePercent": -0.6575,
+      "prevClose": 1014.52,
+      "marketCap": 99765.37962491109,
       "name": "Equinix, Inc.",
       "week52High": 1128.68,
       "week52Low": 720.62,
-      "peTTM": 60.9379,
+      "peTTM": 60.5306,
       "dividendYield": 2.1434,
       "avgVolume10D": 0.83729,
       "recommendation": {
@@ -681,22 +681,22 @@
       "priceTarget": null,
       "news": [
         {
+          "headline": "OpenAI, Anthropic, or Google? It Doesn’t Matter Who Has the Best Model. They Will All Rent From These 2 Data Center REITs.",
+          "url": "https://finnhub.io/api/news?id=2dca7d5b64a427d4bc9c22be456f4066376d8f5623dd54fa220d3ea9df8cf3f0",
+          "source": "Yahoo",
+          "datetime": 1796574603
+        },
+        {
+          "headline": "'Twas The Hike Before Christmas",
+          "url": "https://finnhub.io/api/news?id=4cabd745139bc7c2c752b86593970f02ec2182bdab98c70d847fd99949848d54",
+          "source": "SeekingAlpha",
+          "datetime": 1796547600
+        },
+        {
           "headline": "What Is Equinix (EQIX) Gaining From Its Monterrey Data Center Launch?",
           "url": "https://finnhub.io/api/news?id=91f2cce2b583165385cfb94bcf2f4f5673ef55f3ac1476f5ed799366a37d8b8a",
           "source": "Yahoo",
           "datetime": 1796422435
-        },
-        {
-          "headline": "Want $2,900 In Passive Income? Invest $33,333 In Each of These 3 Data Center REITs",
-          "url": "https://finnhub.io/api/news?id=afcf54608e2a08177b7dc185edc5b034fe161a6972a659cd7e12e67bf2ccce12",
-          "source": "Yahoo",
-          "datetime": 1796415469
-        },
-        {
-          "headline": "Forget Nvidia: Meet the Landlords Collecting AI’s Rent Checks",
-          "url": "https://finnhub.io/api/news?id=229f2a3041a834aa78e5305fc391c42a37ffb75d7abae3b34112e19e80685f86",
-          "source": "Yahoo",
-          "datetime": 1796399723
         }
       ],
       "insiderSentiment": {
@@ -707,16 +707,16 @@
       }
     },
     "CIEN": {
-      "price": 278.01,
-      "changePercent": -5.2454,
-      "prevClose": 293.4,
-      "marketCap": 39424.18935991933,
+      "price": 270.39,
+      "changePercent": -2.7409,
+      "prevClose": 278.01,
+      "marketCap": 38343.61050775278,
       "name": "Ciena Corporation",
       "week52High": 637.51,
-      "week52Low": 186.39,
+      "week52Low": 190.01,
       "peTTM": 60.2439,
       "dividendYield": null,
-      "avgVolume10D": 2.89173,
+      "avgVolume10D": 2.94101,
       "recommendation": {
         "period": "2026-12-01",
         "strongBuy": 9,
@@ -728,22 +728,22 @@
       "priceTarget": null,
       "news": [
         {
-          "headline": "Earnings Volatility Watch: Broadcom Tests The AI Trade, But 5 Stocks Are Priced Fo Bigger Swings This Week",
-          "url": "https://finnhub.io/api/news?id=90749ae059e5655bf8e487614bc85fb80df22436a8f991651b6f44da76807e27",
-          "source": "Benzinga",
-          "datetime": 1796549406
+          "headline": "Ciena (CIEN) Stock Dropped, What Is Behind The Attention Now?",
+          "url": "https://finnhub.io/api/news?id=e358f69ee66ed2c1a91715d60a975953abd59ab4229453fec9606594cc7f9081",
+          "source": "Yahoo",
+          "datetime": 1796692104
         },
         {
-          "headline": "Earnings Calendar Spotlight On SailPoint As Security Software Stocks Shine",
-          "url": "https://finnhub.io/api/news?id=83491ad50d845e154ebb9ef903afb14340d3fb778567aa8990a005d85b91d325",
+          "headline": "Star Tech Investor Gavin Baker’s Top 5 Stock Picks",
+          "url": "https://finnhub.io/api/news?id=d3642cc485ed8db8b63a487e95a60a4b6815b06a6c2e2421968b4a45339311dc",
           "source": "Yahoo",
-          "datetime": 1796406900
+          "datetime": 1796667473
         },
         {
-          "headline": "Coherent Sinks 7%, Astera Labs Down 7% as OpenAI Revenue Shortfall Report Hits AI Optics",
-          "url": "https://finnhub.io/api/news?id=ab4d0a24f5b88f22e05b215fce7199afec3e539ab76e37a3c4162410ae562573",
-          "source": "Yahoo",
-          "datetime": 1796402333
+          "headline": "Top 10 Quant Stocks Of 2026 Recap",
+          "url": "https://finnhub.io/api/news?id=746c3fe4a08a164d06629e131a5fcd1b2505ec75442d988f28f8a25ebc90a0f6",
+          "source": "SeekingAlpha",
+          "datetime": 1796658315
         }
       ],
       "insiderSentiment": {
@@ -754,16 +754,16 @@
       }
     },
     "AMT": {
-      "price": 187.78,
-      "changePercent": 3.3007,
-      "prevClose": 181.78,
-      "marketCap": 87085.51879712981,
+      "price": 188.84,
+      "changePercent": 0.5645,
+      "prevClose": 187.78,
+      "marketCap": 87577.10817559613,
       "name": "American Tower Corporation",
       "week52High": 202.5,
       "week52Low": 160.06,
-      "peTTM": 26.282,
+      "peTTM": 26.6501,
       "dividendYield": 3.25105,
-      "avgVolume10D": 2.19271,
+      "avgVolume10D": 2.40376,
       "recommendation": {
         "period": "2026-12-01",
         "strongBuy": 8,
@@ -775,6 +775,12 @@
       "priceTarget": null,
       "news": [
         {
+          "headline": "'Twas The Hike Before Christmas",
+          "url": "https://finnhub.io/api/news?id=4cabd745139bc7c2c752b86593970f02ec2182bdab98c70d847fd99949848d54",
+          "source": "SeekingAlpha",
+          "datetime": 1796547600
+        },
+        {
           "headline": "4 High-Yield Telecom Stocks Retirees Should Buy Next Week, and None Are Yield Traps",
           "url": "https://finnhub.io/api/news?id=7374178f4f3cb64e8c2f4eafa471eb8801267372da76a56f92e0891d2ed2dde3",
           "source": "Yahoo",
@@ -785,12 +791,6 @@
           "url": "https://finnhub.io/api/news?id=d9ff7d8c1e6a259c80aa744eb1e1e29455cee587d479bc52b6d79f9046c8e9b4",
           "source": "Yahoo",
           "datetime": 1796404892
-        },
-        {
-          "headline": "Forget Nvidia: Meet the Landlords Collecting AI’s Rent Checks",
-          "url": "https://finnhub.io/api/news?id=229f2a3041a834aa78e5305fc391c42a37ffb75d7abae3b34112e19e80685f86",
-          "source": "Yahoo",
-          "datetime": 1796399723
         }
       ],
       "insiderSentiment": {
@@ -801,14 +801,14 @@
       }
     },
     "CEG": {
-      "price": 248.05,
-      "changePercent": -5.8634,
-      "prevClose": 263.5,
-      "marketCap": 87216.4859416759,
+      "price": 243.23,
+      "changePercent": -1.9432,
+      "prevClose": 248.05,
+      "marketCap": 85521.73407239851,
       "name": "Constellation Energy Corp",
       "week52High": 380.78,
       "week52Low": 228.63,
-      "peTTM": 19.958,
+      "peTTM": 19.5702,
       "dividendYield": 0.91071,
       "avgVolume10D": 3.78595,
       "recommendation": {
@@ -822,22 +822,22 @@
       "priceTarget": null,
       "news": [
         {
-          "headline": "Bloom Energy vs. Constellation Energy: Which Energy Stock Is a Better Buy?",
-          "url": "https://finnhub.io/api/news?id=550d66ebab443883adc20c4778fc3efc835986d01a4947a42204565bcfc0db35",
+          "headline": "GE Vernova Stock Rises 20.1% YTD: Right Time to Buy the Stock?",
+          "url": "https://finnhub.io/api/news?id=77dfd7c0de94d82b0c4cb82a2e4e89cc5d5a1c6437640e25b063589ab91b5b61",
           "source": "Yahoo",
-          "datetime": 1796562836
+          "datetime": 1796664000
         },
         {
-          "headline": "BMO Cut Its Vistra Target to $190 From $196. It Still Sees 47% Upside",
-          "url": "https://finnhub.io/api/news?id=8cf3fd8feb81831d3314f616f1ac928fe08afe1e6c0d09fd0496a7b1063285a9",
+          "headline": "Why Did Constellation Energy Stock Fall?",
+          "url": "https://finnhub.io/api/news?id=244a6f36328528ec5e085f48fc490931b160e11bcd83b8d2b617c407e85560a9",
           "source": "Yahoo",
-          "datetime": 1796552595
+          "datetime": 1796659620
         },
         {
-          "headline": "Constellation’s Google Deal Is Large. The First Added Power Is Still Years Away",
-          "url": "https://finnhub.io/api/news?id=57155bd4d9fa0a817381740354d2733160caad2504d0a4a103540bbdc1800fab",
+          "headline": "U.S. Hyperscaler Nuclear Offtake Market Forecast to Grow from $7.9 Billion (2026) to $19.8 Billion by 2036 as Constellation Energy and PSEG Hold Most Remaining Saleable Supply",
+          "url": "https://finnhub.io/api/news?id=80efbc1677c52e78b2f15526d36643e0ad3e1e4e3e0adbbc005d4cc685cb86dd",
           "source": "Yahoo",
-          "datetime": 1796517910
+          "datetime": 1796657700
         }
       ],
       "insiderSentiment": {
@@ -848,16 +848,16 @@
       }
     },
     "DLR": {
-      "price": 169.42,
-      "changePercent": -1.0686,
-      "prevClose": 171.25,
-      "marketCap": 64095.968335943006,
+      "price": 166.4,
+      "changePercent": -1.7826,
+      "prevClose": 169.42,
+      "marketCap": 62953.42353792469,
       "name": "Digital Realty Trust, Inc.",
       "week52High": 208.14,
       "week52Low": 146.23,
       "peTTM": 69.1766,
       "dividendYield": 3.57509,
-      "avgVolume10D": 3.05942,
+      "avgVolume10D": 3.01129,
       "recommendation": {
         "period": "2026-12-01",
         "strongBuy": 12,
@@ -869,22 +869,22 @@
       "priceTarget": null,
       "news": [
         {
-          "headline": "Digital Realty Trust (DLR) Stock Could Be 44% Undervalued After AI Data Center Growth News",
-          "url": "https://finnhub.io/api/news?id=9a1da91f948e2f7f9d1652399fc5f926030d6bc2a2e1feb3779ddee0096573c1",
-          "source": "Yahoo",
-          "datetime": 1796454991
+          "headline": "Digital Realty Trust, Inc. (DLR) Presents at 10th Annual Wells Fargo TMT Summit Transcript",
+          "url": "https://finnhub.io/api/news?id=119f9be709b003cffba4a6a3f5a4224ee530e5928f35c9a4be68cbb5a282ca54",
+          "source": "SeekingAlpha",
+          "datetime": 1796655913
         },
         {
-          "headline": "Digital Realty Trust (DLR) Could Be 24% Undervalued As Pullback Tests Its Growth Story",
-          "url": "https://finnhub.io/api/news?id=d75d761bd42d5ca084352571a1e824626e8f7d2be9971dc5c7a76876e3698830",
+          "headline": "OpenAI, Anthropic, or Google? It Doesn’t Matter Who Has the Best Model. They Will All Rent From These 2 Data Center REITs.",
+          "url": "https://finnhub.io/api/news?id=2dca7d5b64a427d4bc9c22be456f4066376d8f5623dd54fa220d3ea9df8cf3f0",
           "source": "Yahoo",
-          "datetime": 1796444146
+          "datetime": 1796574603
         },
         {
-          "headline": "Want $2,900 In Passive Income? Invest $33,333 In Each of These 3 Data Center REITs",
-          "url": "https://finnhub.io/api/news?id=afcf54608e2a08177b7dc185edc5b034fe161a6972a659cd7e12e67bf2ccce12",
-          "source": "Yahoo",
-          "datetime": 1796415469
+          "headline": "'Twas The Hike Before Christmas",
+          "url": "https://finnhub.io/api/news?id=4cabd745139bc7c2c752b86593970f02ec2182bdab98c70d847fd99949848d54",
+          "source": "SeekingAlpha",
+          "datetime": 1796547600
         }
       ],
       "insiderSentiment": {
@@ -895,10 +895,10 @@
       }
     },
     "CRWV": {
-      "price": 47.94,
-      "changePercent": -12.23,
-      "prevClose": 54.62,
-      "marketCap": 26660.665981640057,
+      "price": 45.23,
+      "changePercent": -5.6529,
+      "prevClose": 47.94,
+      "marketCap": 25153.565110032745,
       "name": "CoreWeave, Inc.",
       "week52High": 138.25,
       "week52Low": 37.4,
@@ -916,22 +916,22 @@
       "priceTarget": null,
       "news": [
         {
-          "headline": "Applied Digital Is “Existentially Tied” to CoreWeave, Warns Ed Zitron. It Needs $10 Billion for the Meta Build",
-          "url": "https://finnhub.io/api/news?id=ed092a369d99c4717d9ff5d7859e81aefb3d84ddccf447a981b7a0780f0b3682",
+          "headline": "Bad News for Nvidia: Neoclouds Are Now Expected to Spend $515 Billion Less Through 2030",
+          "url": "https://finnhub.io/api/news?id=2780fa41f0e18d708247ee29a6a735d5cb3697f1d2eaf702652bc93e144838a5",
           "source": "Yahoo",
-          "datetime": 1796577646
+          "datetime": 1796686525
         },
         {
-          "headline": "1 Stock to Buy and Hold Forever Now That the AI Trade Is Cracking",
-          "url": "https://finnhub.io/api/news?id=8b041ad7f00531a58ebcc719aed8f9784f2f623060795bab4b204b12f03e1a6b",
+          "headline": "Bloomberg Intelligence Cut Its Neocloud Forecast 40%. Applied Digital Has $11 Billion Riding on CoreWeave",
+          "url": "https://finnhub.io/api/news?id=bc59e39c45b4cd4a6c571cf3782732688a668e7cea11554cb120a31b17eca031",
           "source": "Yahoo",
-          "datetime": 1796551442
+          "datetime": 1796685622
         },
         {
-          "headline": "Trump’s Top Economist Calls Nvidia’s Feynman “100 Times Faster Than the Blackwells.” That’s a Problem for CoreWeave",
-          "url": "https://finnhub.io/api/news?id=72394e167bcbac390d754ace4d843e5e2b722fab2573e0e80c651d2d42b86c8e",
+          "headline": "Wall Street is sorting the AI trade by who can pay for it",
+          "url": "https://finnhub.io/api/news?id=dc972c25a0afcb8b2b022e73f5f9838a37dca66eb2214c8ec9e37aadcc68c022",
           "source": "Yahoo",
-          "datetime": 1796548405
+          "datetime": 1796682130
         }
       ],
       "insiderSentiment": {
@@ -942,16 +942,16 @@
       }
     },
     "VST": {
-      "price": 129.05,
-      "changePercent": -3.4924,
-      "prevClose": 133.72,
+      "price": 129.21,
+      "changePercent": 0.124,
+      "prevClose": 129.05,
       "marketCap": 46441.84,
       "name": "Vistra Corp.",
       "week52High": 182.56,
       "week52Low": 110.89,
-      "peTTM": 15.3894,
+      "peTTM": 14.9243,
       "dividendYield": 2.44406,
-      "avgVolume10D": 4.66845,
+      "avgVolume10D": 4.54942,
       "recommendation": {
         "period": "2026-12-01",
         "strongBuy": 8,
@@ -963,22 +963,22 @@
       "priceTarget": null,
       "news": [
         {
-          "headline": "BMO Cut Its Vistra Target to $190 From $196. It Still Sees 47% Upside",
-          "url": "https://finnhub.io/api/news?id=8cf3fd8feb81831d3314f616f1ac928fe08afe1e6c0d09fd0496a7b1063285a9",
+          "headline": "Claude Stock Portfolio: Top 5 Stock Picks and Performance Six Months Later",
+          "url": "https://finnhub.io/api/news?id=0c5e7e57296bcd2e306cfd1f486b9564e901dac2f313e121b5c05b14434a2ca6",
           "source": "Yahoo",
-          "datetime": 1796552595
+          "datetime": 1796681920
         },
         {
-          "headline": "5 Most Popular Utility Stocks Among Hedge Funds Heading into 2027",
-          "url": "https://finnhub.io/api/news?id=dd92c8db11ba179a204d577077236edcdfc40e5b7076165b2d679a70d9cca2f3",
+          "headline": "Could Cheap Vistra Stock Belong In Your Portfolio?",
+          "url": "https://finnhub.io/api/news?id=6785c4649e98a5bb31b5b0c81a9573289aa266aa9e3c6e34ccbf257cfc7f55c4",
           "source": "Yahoo",
-          "datetime": 1796517790
+          "datetime": 1796650493
         },
         {
-          "headline": "How Tariffs Could Reprice Vistra Stock And Other U.S. Utility Names",
-          "url": "https://finnhub.io/api/news?id=630a415fc73de16adc5c73d96fc5d12c5f8402edc675443dee9bdc42071edc83",
-          "source": "Yahoo",
-          "datetime": 1796504954
+          "headline": "Nuclear Stocks Split as Cash-Generating Operators and Equipment Suppliers Outpace Uranium Developers",
+          "url": "https://finnhub.io/api/news?id=eacfa6e4ccfe3269a49d0c2a2adf258778e2bb20cf507c8a3bd135c5e457d500",
+          "source": "ChartMill",
+          "datetime": 1796648759
         }
       ],
       "insiderSentiment": {
@@ -989,16 +989,16 @@
       }
     },
     "CCI": {
-      "price": 85.9,
-      "changePercent": 3.744,
-      "prevClose": 82.8,
-      "marketCap": 36548.83652722826,
+      "price": 85.85,
+      "changePercent": -0.0582,
+      "prevClose": 85.9,
+      "marketCap": 36527.56176956344,
       "name": "Crown Castle Inc",
       "week52High": 95.07,
       "week52Low": 65.32,
-      "peTTM": 44.4633,
+      "peTTM": 44.924,
       "dividendYield": 6.04364,
-      "avgVolume10D": 3.02899,
+      "avgVolume10D": 2.92313,
       "recommendation": {
         "period": "2026-12-01",
         "strongBuy": 6,
@@ -1010,22 +1010,22 @@
       "priceTarget": null,
       "news": [
         {
+          "headline": "Starlink Looms Over T-Mobile. Crown Castle Gets 42% of Its Tower Rent From the Carrier",
+          "url": "https://finnhub.io/api/news?id=5764fd56a42b8a227542787cfc0164c6e37ca2ff40056e14f5990827aa8359ef",
+          "source": "Yahoo",
+          "datetime": 1796684011
+        },
+        {
+          "headline": "Crown Castle Inc. (CCI) Presents at 10th Annual Wells Fargo TMT Summit Transcript",
+          "url": "https://finnhub.io/api/news?id=e2a1d6e01702e4d53302187e929231ef0ae3a3d4ec7567ae2a3a6f86b68233cf",
+          "source": "SeekingAlpha",
+          "datetime": 1796657707
+        },
+        {
           "headline": "Crown Castle Paid Down $7.2 Billion in Debt. These 3 Dividend Stocks Are Cleaning Up Their Finances",
           "url": "https://finnhub.io/api/news?id=8daa4fdc9b0d8866f2ab1fd5082d34703f0df18c0f53e796bd3756fb49165634",
           "source": "Yahoo",
           "datetime": 1796584624
-        },
-        {
-          "headline": "$95 for Crown Castle? Barclays Thinks So, and Here’s How",
-          "url": "https://finnhub.io/api/news?id=e135287cc9faded79b10609dd516a0ff2179898dcb6796cef3319dfdde52b104",
-          "source": "Yahoo",
-          "datetime": 1796471845
-        },
-        {
-          "headline": "Fund Company Proposes New Biblical ETF—With a Big Dividend Kick",
-          "url": "https://finnhub.io/api/news?id=47c5dae7e5af05cb2f63d5ece332e6b1b88ffded81e14815364990818717ce3b",
-          "source": "Yahoo",
-          "datetime": 1796416800
         }
       ],
       "insiderSentiment": {
@@ -1036,16 +1036,16 @@
       }
     },
     "IRM": {
-      "price": 105.56,
-      "changePercent": -1.1703,
-      "prevClose": 106.81,
-      "marketCap": 31439.332122068343,
+      "price": 105.11,
+      "changePercent": -0.4263,
+      "prevClose": 105.56,
+      "marketCap": 31305.30691926326,
       "name": "Iron Mountain Inc",
       "week52High": 134.68,
       "week52Low": 77.77,
-      "peTTM": 68.5692,
+      "peTTM": 68.0463,
       "dividendYield": 4.11327,
-      "avgVolume10D": 1.7685,
+      "avgVolume10D": 1.83398,
       "recommendation": {
         "period": "2026-12-01",
         "strongBuy": 3,
@@ -1057,22 +1057,22 @@
       "priceTarget": null,
       "news": [
         {
-          "headline": "Want $2,900 In Passive Income? Invest $33,333 In Each of These 3 Data Center REITs",
-          "url": "https://finnhub.io/api/news?id=afcf54608e2a08177b7dc185edc5b034fe161a6972a659cd7e12e67bf2ccce12",
+          "headline": "What Iron Mountain Doubters Overlooked",
+          "url": "https://finnhub.io/api/news?id=2806869b7773422d2d40532c8982f0f2880cdf00d850d1eae8c0efd914e68509",
           "source": "Yahoo",
-          "datetime": 1796415469
+          "datetime": 1796677876
         },
         {
-          "headline": "Forget Nvidia: Meet the Landlords Collecting AI’s Rent Checks",
-          "url": "https://finnhub.io/api/news?id=229f2a3041a834aa78e5305fc391c42a37ffb75d7abae3b34112e19e80685f86",
+          "headline": "Is Iron Mountain Stock Now An AI Stock?",
+          "url": "https://finnhub.io/api/news?id=d36acaf3d3b60e017afb93c9aea9b9161b6519e4f1ad61565268f10d2cc6f2f2",
           "source": "Yahoo",
-          "datetime": 1796399723
+          "datetime": 1796647759
         },
         {
-          "headline": "Every AI Chatbot Answer Starts in These Buildings: $90,000 Across These 3 Data Center Stocks Pays More Than $2,500 a Year",
-          "url": "https://finnhub.io/api/news?id=11638163510683e24425f707b43d9f0a8777231ff623b7076770ae8209f76d9e",
-          "source": "Yahoo",
-          "datetime": 1796314912
+          "headline": "If You Invested $1000 In Iron Mountain Stock 5 Years Ago, You Would Have This Much Today",
+          "url": "https://finnhub.io/api/news?id=844ce533a60a532f1f21281cdc56ba4d28e75b7118f75229ff1d839133c08cdb",
+          "source": "Benzinga",
+          "datetime": 1796639468
         }
       ],
       "insiderSentiment": {
@@ -1083,16 +1083,16 @@
       }
     },
     "NRG": {
-      "price": 99.39,
-      "changePercent": -3.4111,
-      "prevClose": 102.9,
-      "marketCap": 20874.01592616997,
+      "price": 98.69,
+      "changePercent": -0.7043,
+      "prevClose": 99.39,
+      "marketCap": 20727.00058869826,
       "name": "NRG Energy Inc",
       "week52High": 189.96,
       "week52Low": 79.65,
       "peTTM": 16.593,
       "dividendYield": 3.29048,
-      "avgVolume10D": 3.85839,
+      "avgVolume10D": 3.85966,
       "recommendation": {
         "period": "2026-12-01",
         "strongBuy": 6,
@@ -1104,6 +1104,12 @@
       "priceTarget": null,
       "news": [
         {
+          "headline": "Argent Capital Management Exited NRG Energy (NRG) Despite the Long-Term Data Center Power Opportunity",
+          "url": "https://finnhub.io/api/news?id=a799afbb3a593a9b926aebfd130176859a81b74651b278dde4ff4c5a7bfdf775",
+          "source": "Yahoo",
+          "datetime": 1796657815
+        },
+        {
           "headline": "NRG Fell 35% Despite Stronger Earnings. What Does Its 2027 Outlook Say?",
           "url": "https://finnhub.io/api/news?id=ef2d2431d9e792b3d3375256882409051470aacb04aa6bbdadb3b9ddbdf4d5d5",
           "source": "Yahoo",
@@ -1114,12 +1120,6 @@
           "url": "https://finnhub.io/api/news?id=682413037aebaadb96aedc8d1e452c7c26e65dfbf3e64e53fa731aa44eea300e",
           "source": "SeekingAlpha",
           "datetime": 1796459400
-        },
-        {
-          "headline": "NRG Energy, Inc. Reports Cybersecurity Incident and Provides Asset Sale Update",
-          "url": "https://finnhub.io/api/news?id=9423448c2e695f2b8b8b78577907ea1ec59df015a8941bf86314049c73384607",
-          "source": "Fintel",
-          "datetime": 1796420401
         }
       ],
       "insiderSentiment": {
@@ -1130,14 +1130,14 @@
       }
     },
     "SMCI": {
-      "price": 24.53,
-      "changePercent": -5.3992,
-      "prevClose": 25.93,
-      "marketCap": 16170.84723180602,
+      "price": 23.08,
+      "changePercent": -5.9111,
+      "prevClose": 24.53,
+      "marketCap": 15214.967801121891,
       "name": "Super Micro Computer Inc",
       "week52High": 51.4,
       "week52Low": 19.48,
-      "peTTM": 4.4226,
+      "peTTM": 4.1477,
       "dividendYield": null,
       "avgVolume10D": 37.31329,
       "recommendation": {
@@ -1151,22 +1151,22 @@
       "priceTarget": null,
       "news": [
         {
-          "headline": "Super Micro Just Posted a $19.9 Billion Quarter. Why Is the Stock Down 48% in Six Months?",
-          "url": "https://finnhub.io/api/news?id=915d3fe3ac9e5c866b9f0c1c4f4838dd11878be0950aaf74e2327fef6665cf07",
+          "headline": "Citi Just Cut Its Nvidia Target to $190 From $240. It Still Sees 45% Upside",
+          "url": "https://finnhub.io/api/news?id=1bcd464b0bfebaa3ec6b5eda6fc96a06a962eeb6eef02647b43f58de98265f9a",
           "source": "Yahoo",
-          "datetime": 1796584656
+          "datetime": 1796683531
         },
         {
-          "headline": "Nvidia Says It’s Shipping “Over 1,000 Vera Rubin Racks” a Month. At Bernstein’s Price, That’s $90 Billion a Year",
-          "url": "https://finnhub.io/api/news?id=3ada16c39d4b5257b6867bcf2c73241618325fcb63843f16c3af6a6759a49e67",
+          "headline": "Nvidia Stock Falls. Jensen Huang’s Return Is Proving Costly.",
+          "url": "https://finnhub.io/api/news?id=dc3f7677ebdc7d1df121bfd3a1a26776213b2d5d0c7b8e70f8fae062b31ed2c0",
           "source": "Yahoo",
-          "datetime": 1796575054
+          "datetime": 1796670420
         },
         {
-          "headline": "Trump’s Commerce Chief Lutnick Says “I Have Nothing to Hide.” His December 17 Hearing Puts Nvidia’s Asia Sales on Trial",
-          "url": "https://finnhub.io/api/news?id=587307203941defb627db7a2303ae9763f44e94e9ebe93465e0f47f3e4c005c4",
+          "headline": "Nvidia Stock Falls as Jensen Huang’s Return Is Proving Costly",
+          "url": "https://finnhub.io/api/news?id=349c5a43e5781a0faa23f6d3f7ab7fa49cc222f720575ca60355b3ab3d28e689",
           "source": "Yahoo",
-          "datetime": 1796567731
+          "datetime": 1796670420
         }
       ],
       "insiderSentiment": {
@@ -1177,16 +1177,16 @@
       }
     },
     "VRT": {
-      "price": 191.54,
-      "changePercent": -6.8113,
-      "prevClose": 205.54,
+      "price": 174.77,
+      "changePercent": -8.7554,
+      "prevClose": 191.54,
       "marketCap": 89526.55,
       "name": "Vertiv Holdings Co",
       "week52High": 379.935,
       "week52Low": 147.82,
-      "peTTM": 31.9575,
+      "peTTM": 29.5607,
       "dividendYield": 0.02343,
-      "avgVolume10D": 6.61738,
+      "avgVolume10D": 6.6414,
       "recommendation": {
         "period": "2026-12-01",
         "strongBuy": 10,
@@ -1198,22 +1198,22 @@
       "priceTarget": null,
       "news": [
         {
-          "headline": "Billionaire Leon Cooperman Added 82% More Ashland and 49% More Capital One in a $3.2 Billion Portfolio",
-          "url": "https://finnhub.io/api/news?id=8cca3eef07b832358a3f98df406d47cb1bc00f85a9604c6e67d84c441b434fa5",
-          "source": "Yahoo",
-          "datetime": 1796575063
+          "headline": "S&P 500 Top Movers: Today's US Session Gainers and Losers",
+          "url": "https://finnhub.io/api/news?id=b12773636dca0662a33e9a9cacc9202545ea67c2b354ae2dd4487c345dad0173",
+          "source": "ChartMill",
+          "datetime": 1796673952
         },
         {
-          "headline": "Vertiv Is Down 50% From Its May High. BMO Still Sees $279",
-          "url": "https://finnhub.io/api/news?id=97c16879830dc67a94872967455682577dd02498713b84c054cdbda1fa88505b",
+          "headline": "What Triggered The Move In Vertiv Stock?",
+          "url": "https://finnhub.io/api/news?id=f04cf2283073c4179dfbcdf40620094cdd7aa542b94b7fee83d7124510e69703",
           "source": "Yahoo",
-          "datetime": 1796552445
+          "datetime": 1796673149
         },
         {
-          "headline": "3 Stocks Riding The AI Data Center Buildout In The US",
-          "url": "https://finnhub.io/api/news?id=7ee0e1ec266ce1253b394306d61dad0b458b97926b9db2527d75add14139d1a2",
-          "source": "Yahoo",
-          "datetime": 1796486908
+          "headline": "S&P 500 Top Movers: Gainers and Losers for Dec. 7, 2026",
+          "url": "https://finnhub.io/api/news?id=742d6e5ea5144ce77f45231cd00d715fb2fff87154db1bc5f96778aaa76d20fd",
+          "source": "ChartMill",
+          "datetime": 1796664952
         }
       ],
       "insiderSentiment": {
